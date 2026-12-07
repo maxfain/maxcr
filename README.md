@@ -72,6 +72,10 @@ The site is the Cloudflare Pages project `maxcr`, connected to this repository w
 3. `www.max.cr`, if wanted: add a proxied placeholder `A` record (`192.0.2.1`) for `www` and a redirect rule from the "Redirect from WWW to root" template under Rules → Redirect Rules.
 4. Retire the old setup: the `inventionfactory` Worker still serves the previous copy of this site at inventionfactory.ai from the `maxfain/inventionfactory` repository. Remove that custom domain when the domain is repurposed, delete the Worker, and archive that repository. While old links circulate, a zone redirect rule from `inventionfactory.ai` to `https://max.cr` keeps them working.
 
+## Pending artwork
+
+Tarball is shown as a text-only row until its crayon illustration exists. Match the eight existing drawings: a child's crayon drawing, thick waxy strokes, wobbly outlines, uneven fill, blue, orange, red, and brown, generous white space, no text, no shading or gradients, square, around 1254 × 1254. Subject for `site/assets/tarball.webp`: a round brown bundle, like a sack, tied at the top with a red bow, with three blue sheets of paper poking out of the opening; nothing else in frame. Then open `site/index.html`, find the Tarball row, remove the `project-noart` class, and uncomment the `<figure>` block in the comment beside it.
+
 ## Launch checklist for max.cr
 
 - `https://max.cr/` loads over HTTPS, and `http://` and `www` redirect to it.
@@ -82,7 +86,7 @@ The site is the Cloudflare Pages project `maxcr`, connected to this repository w
 
 ## Updating content
 
-- Project statuses in this version: BasedAgents, AgentRiders, Telescoped, and GTM Unpacked are Live; Looptail and Mercian are in Private beta; Popsky is in Closed beta; Keyring is Archived.
+- Project statuses in this version: BasedAgents, AgentRiders, Telescoped, GTM Unpacked, and Tarball are Live; Looptail and Mercian are in Private beta; Popsky is in Closed beta; Keyring is Archived.
 - Update the footer "Last updated" date only when content actually changes.
 - Do not invent dates, metrics, anecdotes, testimonials, or roadmap promises, and never describe the generated illustrations as childhood drawings. See `AGENTS.md` and `docs/CONTENT_AND_LAUNCH.md` for the full content boundaries.
 

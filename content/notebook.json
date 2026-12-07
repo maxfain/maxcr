@@ -1,5 +1,12 @@
 [
   {
+    "id": "entry-tarball",
+    "project": "Tarball",
+    "title": "Leave the junk out.",
+    "date": "2026-12-07",
+    "description": "Tarball site snapshot: a command-line packer that turns a repo, a Slack export, or a Notion export into one clean, token-counted file for a model. Live."
+  },
+  {
     "id": "entry-gtmunpacked",
     "project": "GTM Unpacked",
     "title": "Taking the engine apart.",
