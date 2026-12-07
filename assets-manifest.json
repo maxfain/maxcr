@@ -231,7 +231,29 @@
       "mode": "RGBA",
       "has_alpha": true,
       "contains_transparency": true
+    },
+    {
+      "path": "site/assets/tarball.webp",
+      "bytes": 266876,
+      "sha256": "4425c2352c4df8362156fcba2afedbee7b1c34ccd5ce488a8ae31445a4ad4d33",
+      "role": "Tarball illustration; a tied bundle with papers and a tag, drawn procedurally in the crayon style; transparent raster. December 2026.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha": true,
+      "contains_transparency": true
+    },
+    {
+      "path": "originals/tarball-original.png",
+      "bytes": 806008,
+      "sha256": "c50a90e791f61ed23200462095cb132e8f67bd234755436d5d05f81c5a932478",
+      "role": "PNG master of the procedurally drawn Tarball illustration.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha": true,
+      "contains_transparency": true
     }
   ],
-  "updated": "2026-11-11"
+  "updated": "2026-12-07"
 }
